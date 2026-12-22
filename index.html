@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Completed projects</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="slider.js"></script>
+</head>
+<body>
+  <main>
+    <section class="projects" aria-labelledby="projects-title" aria-roledescription="carousel">
+      <nav class="projects__links" aria-label="Choose a project"></nav>
+      <header class="projects__intro">
+        <h1 id="projects-title">Completed<br>projects</h1>
+        <p>Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction market we have made happy more than 1000 families</p>
+      </header>
+      <dl class="projects__details" aria-live="polite" aria-atomic="true">
+        <div><dt>City:</dt><dd data-field="city"></dd></div>
+        <div><dt>Apartment area:</dt><dd data-field="area"></dd></div>
+        <div><dt>Repair time:</dt><dd data-field="time"></dd></div>
+        <div><dt>Repair cost:</dt><dd data-field="cost"></dd></div>
+      </dl>
+      <div class="projects__controls">
+        <button type="button" class="projects__arrow" aria-label="Previous project">
+          <svg width="42" height="14" aria-hidden="true"><path d="M7 1 1 7l6 6M1 7h40"/></svg>
+        </button>
+        <div class="projects__dots"></div>
+        <button type="button" class="projects__arrow" aria-label="Next project">
+          <svg width="42" height="14" aria-hidden="true"><path d="m35 1 6 6-6 6M41 7H1"/></svg>
+        </button>
+      </div>
+      <img class="projects__photo" width="679" height="483" alt="">
+    </section>
+  </main>
+</body>
+</html>
